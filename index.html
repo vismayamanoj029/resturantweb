@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restauarant</title>
+
+     <!-- stylesheet -->
+     <link rel="stylesheet" href="./style.css">
+
+         <!-- Bootstrap -->
+     <!-- css -->
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+      <!-- js -->
+       <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+     <!-- favicon -->
+      <link rel="icon" type="image/png" href="https://tse2.mm.bing.net/th/id/OIP.tFVHJlA4E8le1zbDc9ycVwAAAA?r=0&rs=1&pid=ImgDetMain&o=7&rm=3">
+
+      <!-- google fonts -->
+       <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Lora:ital,wght@0,400..700;1,400..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+
+</head>
+
+   <!-- header -->
+     <header>
+        <div class="navbar">
+        <img src="https://img.freepik.com/premium-vector/elegant-premium-restaurant-food-drink-logo-template_39063-137.jpg" alt="rest" class="rest">
+        <!-- <h3>Fine Dine</h3> -->
+        <ul>
+            <li><a href="">Home</a></li>
+            <li><a href="">Menu</a></li>
+            <li><a href="">Rating</a></li>
+            <li><a href="">Contact</a></li>
+        </ul>
+    </div>
+</header>
+
+<!-- image -->
+ <!-- <img src="https://png.pngtree.com/thumb_back/fh260/background/20241011/pngtree-a-table-with-a-salad-a-salt-and-pepper-shaker-and-image_16363858.jpg" class="img-fluid" width="100%" mt-5px alt="..."> -->
+
+ <!-- Carousel wrapper -->
+<div id="carouselBasicExample" class="carousel slide carousel-fade" data-mdb-ride="carousel" data-mdb-carousel-init>
+  <!-- Indicators -->
+  <div class="carousel-indicators">
+    <button
+      type="button"
+      data-mdb-target="#carouselBasicExample"
+      data-mdb-slide-to="0"
+      class="active"
+      aria-current="true"
+      aria-label="Slide 1"
+    ></button>
+    <button
+      type="button"
+      data-mdb-target="#carouselBasicExample"
+      data-mdb-slide-to="1"
+      aria-label="Slide 2"
+    ></button>
+    <button
+      type="button"
+      data-mdb-target="#carouselBasicExample"
+      data-mdb-slide-to="2"
+      aria-label="Slide 3"
+    ></button>
+  </div>
+
+  <!-- Inner -->
+  <div class="carousel-inner">
+    <!-- Single item -->
+    <div class="carousel-item active">
+      <img src="https://media-cdn.tripadvisor.com/media/photo-m/1280/2e/3e/7e/f9/dinner.jpg" height="500px" class="d-block w-100 " alt="Sunset Over the City"/>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Fine Dine</h5>
+        <p>Nulla vitae elit libero, a pharetra augue mollis interdum.</p>
+      </div>
+    </div>
+
+    <!-- Single item -->
+    <div class="carousel-item">
+      <img src="https://tse2.mm.bing.net/th/id/OIP.wZOeJmB1xAd6sQkA3a5AlgHaE8?r=0&w=1024&h=684&rs=1&pid=ImgDetMain&o=7&rm=3" height="500px" class="d-block w-100 " alt="Canyon at Nigh"/>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Lorem ipsum dolor sit amet consectetur adipisicing elit. </h5>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
+      </div>
+    </div>
+
+    <!-- Single item -->
+    <div class="carousel-item">
+      <img src="https://mdbcdn.b-cdn.net/img/Photos/Slides/img%20(23).webp" class="d-block w-100" alt="Cliff Above a Stormy Sea"/>
+      <div class="carousel-caption d-none d-md-block">
+        <h5>Third slide label</h5>
+        <p>Praesent commodo cursus magna, vel scelerisque nisl consectetur.</p>
+      </div>
+    </div>
+  </div>
+  <!-- Inner -->
+
+  <!-- Controls -->
+  <button class="carousel-control-prev" type="button" data-mdb-target="#carouselBasicExample" data-mdb-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-mdb-target="#carouselBasicExample" data-mdb-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+<!-- Carousel wrapper -->
+
+<!-- content -->
+
+<h3 class="text-light text-center bg-dark p-4">Available Items</h3>
+    <div class="row w-100 p-4">
+        <div class="col-3">
+            <div class="card" style="width: 18rem;">
+  <img src="https://www.chefspencil.com/wp-content/uploads/Burritos-960x960.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <center>
+      <h5 class="card-title">Mexican Dishes</h5>
+    <a href="#" class="btn btn-warning">View</a>
+    </center>
+    
+  </div>
+</div>
+</div>
+    <div class="col-3">
+<div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/premium-photo/tempting-hyderabadi-veg-dum-biryani-white-background-biryani-picture-photography_1020697-179973.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <center>
+       <h5 class="card-title">Rice</h5>
+    <a href="#" class="btn btn-warning">View</a>
+    </center>
+   
+  </div>
+</div>
+</div>
+    <div class="col-3">
+<div class="card" style="width: 18rem;">
+  <img src="https://tse1.mm.bing.net/th/id/OIP.71JZ_ISLGNYJonL-cqYFuwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="...">
+  <div class="card-body">
+    <center>
+<h5 class="card-title">Burger</h5>
+    <a href="#" class="btn btn-warning">View</a>
+    </center>
+    
+  </div>
+</div>
+</div>
+    <div class="col-3">
+<div class="card" style="width: 18rem;">
+  <img src="https://img.freepik.com/premium-photo/amazing-noodles-recipe-food-restaurant-images-hd_555090-22696.jpg?w=740" class="card-img-top" alt="...">
+  <div class="card-body">
+    <center>    <h5 class="card-title">Noodles</h5>
+
+      <a href="#" class="btn btn-warning">View</a></center>
+  </div>
+</div>
+
+        </div>
+        </div>
+
+    <!-- content -->
+
+    <h3 class="text-light text-center  p-4">Review</h3>
+
+    
+
+
+
+
+
+<body>
+    
+</body>
+</html>

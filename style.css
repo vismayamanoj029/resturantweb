@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Nunito", sans-serif;
+}
+.rest{
+    margin-top: 5px;
+    width: 100px;
+    margin: 5px;
+}
+
+/* h3{
+    color: rgb(122, 90, 2);
+    font-size: x-large;
+} */
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+ul li{
+    margin-top: 5px;
+    display: inline-block;
+    margin: 5px;
+}
+
+ul li a{
+    text-decoration: none;
+    color: rgb(122, 90, 2);
+    font-weight: bold;
+    margin-right: 50px;
+}
+
+ul li a:hover{
+    text-shadow: 2px 4px 6px rgb(219, 175, 41);
+}
+
+
